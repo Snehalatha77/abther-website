@@ -25,7 +25,9 @@ The contact form validates entries and opens the visitor's email application wit
 
 ## Hosting
 
-Deploy the HTML files and asset folders to a static website host such as Netlify. Keep `index.html` at the root of the published folder. Updates require a new upload or a Git-connected deployment.
+Import `Snehalatha77/abther-website` into Netlify and deploy the `main` branch. The included `netlify.toml` publishes the project root; leave the build command empty. No environment variables are required. Netlify can then redeploy the website whenever changes are pushed to `main`.
+
+For a manual deployment, upload the HTML files and asset folders with `index.html` at the root of the published folder.
 
 Generated reports in `deliverables/` and local configuration files are excluded from Git.
 

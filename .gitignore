@@ -8,6 +8,7 @@
 .aws/
 .codex/
 .agents/
+.netlify/
 *.pem
 *.key
 
