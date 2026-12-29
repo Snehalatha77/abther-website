@@ -1,0 +1,24 @@
+# Generated research and implementation reports
+/deliverables/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+*.pem
+*.key
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local development output
+node_modules/
+__pycache__/
+*.log

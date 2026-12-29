@@ -1,0 +1,18 @@
+# AbTher Biotech — robots.txt
+#
+# PREVIEW MODE: this staging build is intentionally hidden from search engines.
+# Every page also carries <meta name="robots" content="noindex, nofollow">.
+#
+# >>> BEFORE GOING LIVE: replace the block below with the PRODUCTION block,
+#     and remove the noindex meta tag from each .html file. <<<
+
+User-agent: *
+Disallow: /
+
+# ----------------------------------------------------------------------
+# PRODUCTION (uncomment when approved for launch, and delete the lines above):
+#
+# User-agent: *
+# Allow: /
+# Sitemap: https://www.abther.com/sitemap.xml
+# ----------------------------------------------------------------------
